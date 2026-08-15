@@ -1,0 +1,17 @@
+{
+  "name": "stadiongo",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "dev:web": "npm --workspace @stadiongo/web run dev",
+    "build:web": "npm --workspace @stadiongo/web run build",
+    "lint:web": "npm --workspace @stadiongo/web run lint",
+    "typecheck:web": "npm --workspace @stadiongo/web run typecheck"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

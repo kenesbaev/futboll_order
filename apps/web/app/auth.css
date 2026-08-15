@@ -1,0 +1,40 @@
+.code-hint {
+  margin: 0 0 18px;
+  padding: 11px 13px;
+  border-radius: 8px;
+  background: #eef6e3;
+  color: #315a45;
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.code-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 15px;
+}
+
+.code-actions a,
+.code-actions button {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: var(--green-2);
+  cursor: pointer;
+  font-size: 11px;
+  text-decoration: underline;
+}
+
+@media (max-width: 390px) {
+  .login-button {
+    max-width: 132px;
+    text-align: center;
+  }
+
+  .code-actions {
+    align-items: center;
+    flex-direction: column;
+  }
+}
